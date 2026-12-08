@@ -248,4 +248,3 @@ player_transfer_market/
 └── docs/readme/hero.gif    # Animated project banner
 ```
 
-Built by [Matthew Campoverde](https://github.com/mcampo0215).
