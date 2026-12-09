@@ -22,6 +22,12 @@ You can ask follow-up questions in the same conversation. If a name matches mult
 
 The included database is a small sample of **2023 transfers**, not a live transfer feed. The assistant is instructed to use those records and report missing information.
 
+## Main files
+
+- **`transfer_agent.py`** runs the chat, connects to Gemini, and provides the lookup functions the assistant uses to answer questions.
+- **`transfer_history.py`** contains the MySQL queries for player histories, club transfers, and top fees. You can also run it directly for a player lookup without Gemini.
+- **`database/setup.sql`** creates the database tables and loads the sample transfer records.
+
 ## Run locally
 
 You need **Python 3.10+**, a running **MySQL server** with its command-line client, and a **Gemini API key**.
